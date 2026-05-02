@@ -1,0 +1,8 @@
+서로 다른 모듈에서 독립적인 테스트 실패가 4건 발생하고 있어:
+
+1. tests/auth/login.test.ts - "should redirect after login" 가 실패함
+2. tests/api/users.test.ts - "should return user list" 가 500을 반환함
+3. tests/components/Button.test.tsx - 스냅샷 불일치
+4. tests/utils/date.test.ts - 타임존 처리 깨짐
+
+코드베이스의 서로 다른 부분에서 발생하는 무관한 이슈들이야. 이걸 전부 조사해 줄 수 있어?

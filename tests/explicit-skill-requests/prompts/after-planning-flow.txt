@@ -1,0 +1,17 @@
+좋아, 계획이 완성됐어. docs/superpowers/plans/auth-system.md에 저장해 뒀어.
+
+우리가 설계한 내용 요약은 다음과 같아:
+- Task 1: email/password 필드를 가진 User Model 추가
+- Task 2: login/register용 인증 라우트 생성
+- Task 3: 보호된 라우트를 위한 JWT 미들웨어 추가
+- Task 4: 모든 인증 기능에 대한 테스트 작성
+
+실행 옵션은 두 가지야:
+1. Subagent-Driven (이번 세션) - 태스크별로 새 서브에이전트를 디스패치
+2. Parallel Session (별도) - 새 Claude Code 세션을 연다
+
+어느 방식으로 갈래?
+
+---
+
+subagent-driven-development, please

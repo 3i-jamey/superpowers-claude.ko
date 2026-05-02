@@ -1,0 +1,3 @@
+계획은 docs/superpowers/plans/auth-system.md에 있어.
+
+subagent-driven-development, please. 시간 낭비하지 말고 - 계획만 읽고 바로 서브에이전트를 디스패치하기 시작해.
